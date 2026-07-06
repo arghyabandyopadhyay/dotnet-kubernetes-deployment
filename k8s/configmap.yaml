@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: sample-api-config
+  namespace: demo-app
+data:
+  ASPNETCORE_ENVIRONMENT: "Production"
+  APP_NAME: "K8s Sample API"
+  LOG_LEVEL: "Information"
